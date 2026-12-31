@@ -1,0 +1,327 @@
+1. API Testing Fundamentals
+1. What is an API?
+2. What is API Testing?
+3. What is REST API?
+4. What is SOAP API?
+5. Difference between REST and SOAP.
+6. What is REST Architecture?
+7. What are HTTP and HTTPS?
+8. What is a Client and Server?
+9. What is Request and Response?
+10. What is JSON and XML?
+11. What is an API Endpoint?
+12. What is a Base URL?
+13. What is an API Resource?
+14. What is Statelessness?
+15. What are CRUD operations?
+2. HTTP Methods
+1. GET
+2. POST
+3. PUT
+4. PATCH
+5. DELETE
+6. HEAD
+7. OPTIONS
+Practical concepts:
+- Difference between GET and POST.
+- Difference between PUT and PATCH.
+- Difference between PUT and POST.
+- Idempotent methods.
+- Safe HTTP methods.
+3. HTTP Status Codes
+1. 1xx – Informational
+2. 2xx – Success
+3. 3xx – Redirection
+4. 4xx – Client Errors
+5. 5xx – Server Errors
+Important status codes:
+- 200 – OK
+- 201 – Created
+- 204 – No Content
+- 301 – Moved Permanently
+- 400 – Bad Request
+- 401 – Unauthorized
+- 403 – Forbidden
+- 404 – Not Found
+- 405 – Method Not Allowed
+- 409 – Conflict
+- 415 – Unsupported Media Type
+- 422 – Unprocessable Entity
+- 429 – Too Many Requests
+- 500 – Internal Server Error
+- 502 – Bad Gateway
+- 503 – Service Unavailable
+4. Rest Assured Introduction and Setup
+1. What is Rest Assured?
+2. Features of Rest Assured.
+3. Advantages of Rest Assured.
+4. Rest Assured Architecture.
+5. Rest Assured vs Postman.
+6. Rest Assured vs Apache HttpClient.
+7. Installing Java and IntelliJ IDEA.
+8. Creating a Maven Project.
+9. Adding Rest Assured dependencies.
+10. Understanding Rest Assured packages.
+11. First Rest Assured API automation script.
+5. Rest Assured Given-When-Then Syntax
+1. Understanding BDD syntax.
+2. given()
+3. when()
+4. then()
+5. and()
+6. log()
+7. extract()
+8. response()
+Example:
+given()
+    .baseUri("https://reqres.in")
+.when()
+    .get("/api/users/2")
+.then()
+    .statusCode(200)
+    .log().all();
+
+
+6. Request Specification
+1. Base URI
+2. Base Path
+3. Request Headers
+4. Query Parameters
+5. Path Parameters
+6. Form Parameters
+7. Request Cookies
+8. Request Body
+9. Content Type
+10. Accept Header
+11. Authentication
+12. RequestSpecification Interface
+13. Request Specification Reusability
+7. Response Validation
+1. Validate Status Code.
+2. Validate Status Line.
+3. Validate Response Headers.
+4. Validate Response Body.
+5. Validate Response Time.
+6. Validate Cookies.
+7. Validate Content Type.
+8. Validate JSON Response.
+9. Validate XML Response.
+10. Validate Multiple Response Conditions.
+8. JSON Handling
+1. Introduction to JSON.
+2. JSON Objects.
+3. JSON Arrays.
+4. Nested JSON Objects.
+5. JSON Parsing.
+6. JsonPath.
+7. Extracting JSON Values.
+8. Extracting Array Elements.
+9. Validating Nested JSON.
+10. Validating JSON Schema.
+11. Handling Dynamic JSON Responses.
+9. Path Parameters and Query Parameters
+1. What are Path Parameters?
+2. What are Query Parameters?
+3. Difference between Path and Query Parameters.
+4. Using pathParam().
+5. Using queryParam().
+6. Using queryParams().
+7. Handling Multiple Parameters.
+10. Request Payload Handling
+1. Sending JSON Payload.
+2. Sending XML Payload.
+3. Sending String Payload.
+4. Sending Java Object as Payload.
+5. Serialization.
+6. Deserialization.
+7. POJO Classes.
+8. Using Jackson.
+9. Using Gson.
+10. Handling Nested POJO Objects.
+11. Authentication and Authorization
+1. What is Authentication?
+2. What is Authorization?
+3. Difference between Authentication and Authorization.
+4. Basic Authentication.
+5. Digest Authentication.
+6. Preemptive Authentication.
+7. Bearer Token Authentication.
+8. OAuth 1.0.
+9. OAuth 2.0.
+10. API Key Authentication.
+11. JWT Authentication.
+12. Handling Access Tokens.
+13. Generating and Refreshing Tokens.
+14. Handling Expired Tokens.
+15. Sending Authorization Headers.
+12. Serialization and Deserialization
+1. What is Serialization?
+2. What is Deserialization?
+3. Difference between Serialization and Deserialization.
+4. POJO Class Creation.
+5. Getters and Setters.
+6. Default Constructor.
+7. Parameterized Constructor.
+8. Jackson Databind.
+9. Gson Library.
+10. Handling Nested JSON Objects.
+11. Handling JSON Arrays.
+12. Converting JSON to Java Objects.
+13. Converting Java Objects to JSON.
+13. Response Extraction
+1. What is Response Extraction?
+2. Extracting Response Body.
+3. Extracting Status Code.
+4. Extracting Headers.
+5. Extracting Cookies.
+6. Extracting JSON Values.
+7. Extracting Nested JSON Values.
+8. Extracting Multiple Values.
+9. Storing Extracted Values in Variables.
+10. Using Extracted Values in Subsequent API Requests.
+14. Request and Response Specifications
+1. What is RequestSpecification?
+2. What is ResponseSpecification?
+3. RequestSpecBuilder.
+4. ResponseSpecBuilder.
+5. Reusable Base URI.
+6. Common Headers.
+7. Common Authentication.
+8. Common Response Validation.
+9. Specification Reusability.
+10. Global Request Configuration.
+15. API Chaining
+1. What is API Chaining?
+2. Extracting ID from POST Response.
+3. Passing ID to GET Request.
+4. Passing ID to PUT Request.
+5. Passing ID to DELETE Request.
+6. Sharing Data Between API Requests.
+7. End-to-End CRUD API Testing.
+8. Dynamic Test Data Handling.
+16. Advanced Rest Assured Concepts
+1. Request and Response Logging.
+2. Logging Only When Validation Fails.
+3. Filters.
+4. Custom Filters.
+5. Authentication Filters.
+6. Error Handling.
+7. Exception Handling.
+8. Multipart File Upload.
+9. File Download.
+10. Cookies and Sessions.
+11. SSL Certificate Handling.
+12. Proxy Configuration.
+13. URL Encoding.
+14. Redirect Handling.
+15. Request Timeouts.
+16. Configuration Management.
+17. Custom Object Mapping.
+18. JSON Schema Validation.
+19. XML Validation.
+20. Parallel API Execution.
+17. Rest Assured with TestNG
+1. Introduction to TestNG.
+2. Integrating Rest Assured with TestNG.
+3. Writing API Test Cases.
+4. Using @Test.
+5. Using @BeforeMethod.
+6. Using @AfterMethod.
+7. Using @BeforeClass.
+8. Using @AfterClass.
+9. TestNG Assertions.
+10. Hard Assertions vs Soft Assertions.
+11. DataProvider.
+12. Parameterization.
+13. TestNG Groups.
+14. TestNG Dependencies.
+15. Priority.
+16. TestNG XML.
+17. Parallel Execution.
+18. TestNG Listeners.
+19. Retry Analyzer.
+20. Generating Test Reports.
+18. Rest Assured with Cucumber BDD
+1. Introduction to BDD.
+2. What is Cucumber?
+3. Gherkin Syntax.
+4. Feature Files.
+5. Scenario and Scenario Outline.
+6. Given, When, Then.
+7. Step Definition.
+8. Cucumber Runner Class.
+9. Hooks.
+10. Background.
+11. Data Tables.
+12. Scenario Context.
+13. Passing Data Between Steps.
+14. Cucumber with Rest Assured.
+15. Cucumber with TestNG.
+16. Cucumber Reports.
+17. Parallel Execution.
+18. Rerunning Failed Scenarios.
+19. Rest Assured Framework Development
+1. Understanding Framework Architecture.
+2. Creating Maven Project Structure.
+3. Designing Base Test Class.
+4. Creating Base URI Configuration.
+5. Creating API Utility Classes.
+6. Creating Request Specification Class.
+7. Creating Response Specification Class.
+8. Creating POJO Classes.
+9. Creating Payload Management.
+10. Managing Test Data.
+11. Managing Environment Configuration.
+12. Managing Authentication Tokens.
+13. Creating Reusable Methods.
+14. Implementing Logging.
+15. Exception Handling.
+16. Implementing TestNG.
+17. Implementing Cucumber.
+18. Implementing Reporting.
+19. Implementing Parallel Execution.
+20. Integrating Framework with Jenkins.
+21. Git and GitHub Integration.
+22. CI/CD Pipeline Execution.
+20. API Testing Scenarios – Practical Exercises
+No.	Practical exercise
+1	Automate GET API
+2	Automate POST API
+3	Automate PUT API
+4	Automate PATCH API
+5	Automate DELETE API
+6	Validate response status code
+7	Validate JSON response body
+8	Validate response headers
+9	Validate response time
+10	Extract and reuse response ID
+11	Automate complete CRUD operations
+12	Automate Basic Authentication
+13	Automate Bearer Token Authentication
+14	Automate OAuth 2.0
+15	Upload a file using Multipart
+16	Download a file
+17	Validate JSON Schema
+18	Handle dynamic JSON payloads
+19	Execute APIs using DataProvider
+20	Execute APIs in parallel
+21	Automate dependent APIs
+22	Validate negative test scenarios
+23	Handle 400, 401, 403 and 500 errors
+24	Build an end-to-end API automation framework
+
+21. Rest Assured Interview Preparation
+1. Basic Rest Assured Interview Questions.
+2. Intermediate Rest Assured Interview Questions.
+3. Advanced Rest Assured Interview Questions.
+4. Java Programming Questions for API Automation.
+5. HTTP Methods and Status Code Questions.
+6. Authentication and Authorization Questions.
+7. JSON and JSONPath Questions.
+8. Serialization and Deserialization Questions.
+9. TestNG Integration Questions.
+10. Cucumber Integration Questions.
+11. Framework Design Questions.
+12. Real-Time Scenario-Based Questions.
+13. API Automation Coding Exercises.
+14. Framework Troubleshooting Questions.
